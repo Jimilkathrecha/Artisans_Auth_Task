@@ -1,0 +1,69 @@
+{
+  "info": {
+    "_postman_id": "6cca3867-59af-405c-bbc8-d8a766b33be4",
+    "name": "Artisans Task API's",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "28070698",
+    "_collection_link": "https://go.postman.co/collection/28070698-6cca3867-59af-405c-bbc8-d8a766b33be4?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Login Auth",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"email\":\"test@example.com\",\r\n    \"password\":\"Test@123\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{Port}}/auth/login",
+          "host": [
+            "{{Port}}"
+          ],
+          "path": [
+            "auth",
+            "login"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Profile",
+      "protocolProfileBehavior": {
+        "disableBodyPruning": true
+      },
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "token",
+            "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MiwiZW1haWwiOiJ0ZXN0QGV4YW1wbGUuY29tIiwiaWF0IjoxNzcwODk5NDg2LCJleHAiOjE3NzA5MDMwODZ9.-nC5dicMymq7ms-xnVPxntpeljKxm17XVpqN0Jh1a8U",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": ""
+        },
+        "url": {
+          "raw": "{{Port}}/auth/me",
+          "host": [
+            "{{Port}}"
+          ],
+          "path": [
+            "auth",
+            "me"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
